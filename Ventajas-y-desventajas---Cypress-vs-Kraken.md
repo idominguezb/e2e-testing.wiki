@@ -3,7 +3,7 @@
 ### Ventajas
 * Se puede ejecutar headless lo que implica que no gasta tanto recursos al  ejecutarse
 ### Desventajas
-
+* No se pueden ejecutar pruebas en paralelo
 ## Kraken 
 
 ### Ventajas
