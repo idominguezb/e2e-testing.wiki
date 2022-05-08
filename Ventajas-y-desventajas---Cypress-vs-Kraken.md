@@ -5,7 +5,7 @@
 * Hay mas documentación sobre esta herramienta
 ### Desventajas
 * No se pueden ejecutar pruebas en paralelo
-*
+
 ## Kraken 
 
 ### Ventajas
