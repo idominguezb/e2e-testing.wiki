@@ -1,12 +1,14 @@
 ## Cypress
 
 ### Ventajas
-*
+* Se puede ejecutar headless lo que implica que no gasta tanto recursos al  ejecutarse
 ### Desventajas
 
 ## Kraken 
 
 ### Ventajas
 * Permite hacer pruebas paralelamente
+* Al realizar la descripción de las pruebas en lenguaje natural es más sencillo que la prueba sea entendida.
 ### Desventajas
 * Es difícil de instalar
+* Al realizar las pruebas con Kraken se genera muchos archivos temporales y la cantidad es significativa, consumiendo gran cantidad de memoria de almacenamiento
