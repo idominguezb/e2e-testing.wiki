@@ -2,8 +2,10 @@
 
 ### Ventajas
 * Se puede ejecutar headless lo que implica que no gasta tanto recursos al  ejecutarse
+* Hay mas documentación sobre esta herramienta
 ### Desventajas
 * No se pueden ejecutar pruebas en paralelo
+*
 ## Kraken 
 
 ### Ventajas
@@ -12,3 +14,4 @@
 ### Desventajas
 * Es difícil de instalar
 * Al realizar las pruebas con Kraken se genera muchos archivos temporales y la cantidad es significativa, consumiendo gran cantidad de memoria de almacenamiento
+* No mucha documentacion sobre esta herramienta
