@@ -1,5 +1,5 @@
-Para realizar el vrt comparamos los screenshot generado con cypress en la version 3.42 con las de kraken que tomaba screenshot en la version 4.47 tratando de tomar screenshot en los mismos pasos
+Para realizar el VRT comparamos los screenshot generado con cypress en la version 3.42 con las de kraken que tomaba screenshot en la version 4.47, tratando siempre de tomar screenshot en los mismos pasos
 # Cypress
 Para tomar captura en cypress utilizamos el comando cy.screenshot()
 # Kraken
-Para tomar captura en kraken creamos un paso llamado I take a screenshot  el cual guardaba la foto en una ruta que nosotros determinamos 
+Antes de la ejecucion de cada prueba utilizando before donde definíamos la ruta a la cual queríamos que fuera y creaba una carpeta llamada results con dos subcarpetas 4.47 y 3.42 que contenían el nombre del escenario a ejecutar de tal manera que el directorio que genera es "results/version/nombre-escenario/step#.png", el nombre de la screenshot tomaba el valor de una variable llamada step la cual iría incrementando a medida que entraramos al paso de I take a screenshot. Se decidió utilizar esta el comando saveScreenshot() de webdriver debido a que era muy difícil encontrar los screenshot que generaba kraken automáticamente. De igual manera se decidieron juntar las funcionalidades la cuales se irían a comparar debido a que si se ejecutaban el feature de la funcionalidad las screenshot podrían variar mas debido a que todos los escenarios se ejecutan de manera paralela estos podrian cambiar la informacion que se mostraba
