@@ -22,3 +22,4 @@
 * Al realizar las pruebas con Kraken se genera muchos archivos temporales y la cantidad es significativa, consumiendo gran cantidad de memoria de almacenamiento
 * Consume mas recursos al realizar pruebas
 * No hay mucha documentación sobre esta herramienta
+* Cuando se quiere realizar pruebas de regresión al ser en paralelo esto puede afectar cuando se haga la comparación debido a que una feature puede afectar agregando informacion adicional en la pantalla
